@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BE123C"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="1500" fill="#F8FAFC"/>
+
+  <!-- Title -->
+  <text x="600" y="55" text-anchor="middle" font-size="28" font-weight="700" fill="#0F172A">Thalia Technologies — LinkedIn Blog Workflow</text>
+  <text x="600" y="85" text-anchor="middle" font-size="15" fill="#475569">One blog every 3 days · 70% educational + 30% promotional · Distributed via founder LinkedIn</text>
+
+  <!-- STEP 0 -->
+  <g filter="url(#shadow)">
+    <rect x="350" y="120" width="500" height="80" rx="14" fill="url(#g1)"/>
+    <text x="600" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">STEP 0 · RESEARCH (monthly refresh)</text>
+    <text x="600" y="175" text-anchor="middle" font-size="13" fill="#E0F2F1">Competitors · GSC + Ahrefs · Shopify Editions · Trend radar</text>
+  </g>
+  <line x1="600" y1="200" x2="600" y2="240" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- STEP 1 -->
+  <g filter="url(#shadow)">
+    <rect x="350" y="245" width="500" height="80" rx="14" fill="url(#g1)"/>
+    <text x="600" y="275" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">STEP 1 · EDITORIAL CALENDAR</text>
+    <text x="600" y="300" text-anchor="middle" font-size="13" fill="#E0F2F1">30 topics × 5–6 keywords · 7 pillars · mapped to Thalia apps</text>
+  </g>
+  <line x1="600" y1="325" x2="600" y2="365" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 3-day production cycle banner -->
+  <g>
+    <rect x="80" y="370" width="1040" height="40" rx="8" fill="#E2E8F0"/>
+    <text x="600" y="396" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">▼ REPEATING 3-DAY PRODUCTION CYCLE ▼</text>
+  </g>
+
+  <!-- STEP 2 -->
+  <g filter="url(#shadow)">
+    <rect x="80" y="430" width="240" height="100" rx="14" fill="url(#g2)"/>
+    <text x="200" y="460" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">STEP 2 · BRIEF</text>
+    <text x="200" y="482" text-anchor="middle" font-size="12" fill="#DBEAFE">Day 0 · 5 min</text>
+    <text x="200" y="503" text-anchor="middle" font-size="11" fill="#DBEAFE">Title · KW · Trend hook</text>
+    <text x="200" y="518" text-anchor="middle" font-size="11" fill="#DBEAFE">App · Reader · Comp SERP</text>
+  </g>
+  <line x1="320" y1="480" x2="380" y2="480" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- STEP 3 -->
+  <g filter="url(#shadow)">
+    <rect x="380" y="430" width="240" height="100" rx="14" fill="url(#g2)"/>
+    <text x="500" y="460" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">STEP 3 · OUTLINE + SERP</text>
+    <text x="500" y="482" text-anchor="middle" font-size="12" fill="#DBEAFE">Day 1 · 1 hr</text>
+    <text x="500" y="503" text-anchor="middle" font-size="11" fill="#DBEAFE">Top-10 SERP scan</text>
+    <text x="500" y="518" text-anchor="middle" font-size="11" fill="#DBEAFE">H2/H3 map · TL;DR</text>
+  </g>
+  <line x1="620" y1="480" x2="680" y2="480" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- STEP 4 -->
+  <g filter="url(#shadow)">
+    <rect x="680" y="430" width="240" height="100" rx="14" fill="url(#g2)"/>
+    <text x="800" y="460" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">STEP 4 · DRAFT</text>
+    <text x="800" y="482" text-anchor="middle" font-size="12" fill="#DBEAFE">Day 1–2 · 3–4 hrs</text>
+    <text x="800" y="503" text-anchor="middle" font-size="11" fill="#DBEAFE">1500–2200 words</text>
+    <text x="800" y="518" text-anchor="middle" font-size="11" fill="#DBEAFE">70 % edu / 30 % promo</text>
+  </g>
+  <line x1="920" y1="480" x2="970" y2="480" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- STEP 5 -->
+  <g filter="url(#shadow)">
+    <rect x="970" y="430" width="150" height="100" rx="14" fill="url(#g2)"/>
+    <text x="1045" y="460" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">STEP 5</text>
+    <text x="1045" y="478" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">IMAGES + LINKS</text>
+    <text x="1045" y="498" text-anchor="middle" font-size="11" fill="#DBEAFE">Day 2 · 1 hr</text>
+    <text x="1045" y="514" text-anchor="middle" font-size="11" fill="#DBEAFE">Schema · Alt-text</text>
+  </g>
+  <line x1="1045" y1="530" x2="1045" y2="580" stroke="#475569" stroke-width="2"/>
+  <line x1="1045" y1="580" x2="600" y2="580" stroke="#475569" stroke-width="2"/>
+  <line x1="600" y1="580" x2="600" y2="610" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- STEP 6 -->
+  <g filter="url(#shadow)">
+    <rect x="350" y="615" width="500" height="80" rx="14" fill="url(#g3)"/>
+    <text x="600" y="645" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">STEP 6 · EDIT + QA</text>
+    <text x="600" y="670" text-anchor="middle" font-size="13" fill="#EDE9FE">Day 3 AM · 45 min · Fact-check · Plagiarism · Brand voice · Founder approves &lt; 15 min</text>
+  </g>
+  <line x1="600" y1="695" x2="600" y2="735" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- STEP 7 -->
+  <g filter="url(#shadow)">
+    <rect x="350" y="740" width="500" height="80" rx="14" fill="url(#g3)"/>
+    <text x="600" y="770" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">STEP 7 · PUBLISH</text>
+    <text x="600" y="795" text-anchor="middle" font-size="13" fill="#EDE9FE">Day 3, 9:30 AM IST · thaliatechnologies.com/blog · Syndicate to Medium (canonical)</text>
+  </g>
+  <line x1="600" y1="820" x2="600" y2="860" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- STEP 8 -->
+  <g filter="url(#shadow)">
+    <rect x="100" y="865" width="1000" height="200" rx="14" fill="url(#g4)"/>
+    <text x="600" y="895" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">STEP 8 · LINKEDIN ENGINE  (Day 3 → Day 7)</text>
+
+    <rect x="140" y="915" width="280" height="125" rx="10" fill="#fff" fill-opacity="0.15"/>
+    <text x="280" y="940" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Day 3 · Hook Post</text>
+    <text x="280" y="965" text-anchor="middle" font-size="11" fill="#FEF3C7">Native LI text · 1,200 chars</text>
+    <text x="280" y="985" text-anchor="middle" font-size="11" fill="#FEF3C7">Hook → 3 takeaways</text>
+    <text x="280" y="1005" text-anchor="middle" font-size="11" fill="#FEF3C7">Link in 1st comment</text>
+    <text x="280" y="1025" text-anchor="middle" font-size="11" fill="#FEF3C7">Founder profile (10× reach)</text>
+
+    <rect x="460" y="915" width="280" height="125" rx="10" fill="#fff" fill-opacity="0.15"/>
+    <text x="600" y="940" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Day 5 · Carousel</text>
+    <text x="600" y="965" text-anchor="middle" font-size="11" fill="#FEF3C7">8–10 PDF slides</text>
+    <text x="600" y="985" text-anchor="middle" font-size="11" fill="#FEF3C7">Summarizes the post</text>
+    <text x="600" y="1005" text-anchor="middle" font-size="11" fill="#FEF3C7">6.6% engagement avg</text>
+    <text x="600" y="1025" text-anchor="middle" font-size="11" fill="#FEF3C7">vs 2% for text-only</text>
+
+    <rect x="780" y="915" width="280" height="125" rx="10" fill="#fff" fill-opacity="0.15"/>
+    <text x="920" y="940" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Day 7 · Quote Card</text>
+    <text x="920" y="965" text-anchor="middle" font-size="11" fill="#FEF3C7">1 stat → visual quote</text>
+    <text x="920" y="985" text-anchor="middle" font-size="11" fill="#FEF3C7">Builds author authority</text>
+    <text x="920" y="1005" text-anchor="middle" font-size="11" fill="#FEF3C7">Employees re-share</text>
+    <text x="920" y="1025" text-anchor="middle" font-size="11" fill="#FEF3C7">within 1 hr of posting</text>
+  </g>
+  <line x1="600" y1="1065" x2="600" y2="1105" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- STEP 9 -->
+  <g filter="url(#shadow)">
+    <rect x="350" y="1110" width="500" height="100" rx="14" fill="url(#g5)"/>
+    <text x="600" y="1140" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">STEP 9 · MEASURE + RECYCLE</text>
+    <text x="600" y="1163" text-anchor="middle" font-size="13" fill="#FFE4E6">Weekly: GSC clicks · LinkedIn dwell time · UTM installs</text>
+    <text x="600" y="1184" text-anchor="middle" font-size="13" fill="#FFE4E6">Day 90: Refresh older posts → 10–30 % rank lift</text>
+  </g>
+
+  <!-- KPI bar -->
+  <g>
+    <rect x="80" y="1240" width="1040" height="220" rx="14" fill="#fff" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="600" y="1270" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">KEY KPIs</text>
+
+    <text x="180" y="1310" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Organic sessions</text>
+    <text x="180" y="1335" text-anchor="middle" font-size="22" font-weight="700" fill="#0F766E">25K /mo</text>
+    <text x="180" y="1355" text-anchor="middle" font-size="11" fill="#64748B">by Day 180</text>
+
+    <text x="380" y="1310" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">App installs / blog</text>
+    <text x="380" y="1335" text-anchor="middle" font-size="22" font-weight="700" fill="#0F766E">250 /mo</text>
+    <text x="380" y="1355" text-anchor="middle" font-size="11" fill="#64748B">by Day 180 (UTM-tracked)</text>
+
+    <text x="600" y="1310" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">LinkedIn impressions</text>
+    <text x="600" y="1335" text-anchor="middle" font-size="22" font-weight="700" fill="#0F766E">400K /mo</text>
+    <text x="600" y="1355" text-anchor="middle" font-size="11" fill="#64748B">across 3 post formats</text>
+
+    <text x="820" y="1310" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Backlinks earned</text>
+    <text x="820" y="1335" text-anchor="middle" font-size="22" font-weight="700" fill="#0F766E">120</text>
+    <text x="820" y="1355" text-anchor="middle" font-size="11" fill="#64748B">by Day 180</text>
+
+    <text x="1020" y="1310" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Page-1 rankings</text>
+    <text x="1020" y="1335" text-anchor="middle" font-size="22" font-weight="700" fill="#0F766E">22 blogs</text>
+    <text x="1020" y="1355" text-anchor="middle" font-size="11" fill="#64748B">by Day 180</text>
+
+    <text x="600" y="1410" text-anchor="middle" font-size="12" fill="#64748B">Cadence: 1 publish every 3 days · 30 blogs over 90 days · ≈120 blogs / year</text>
+    <text x="600" y="1432" text-anchor="middle" font-size="12" fill="#64748B">Each blog = 1 site post + 3 LinkedIn assets + employee amplification</text>
+  </g>
+
+</svg>

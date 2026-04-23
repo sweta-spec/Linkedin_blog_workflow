@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1800" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="card3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="card4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="card5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="card6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="card7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="1800" fill="url(#bg)"/>
+
+  <!-- HEADER -->
+  <text x="500" y="70" text-anchor="middle" font-size="34" font-weight="800" fill="#7C2D12">How Thalia Turns Ideas Into Blogs</text>
+  <text x="500" y="105" text-anchor="middle" font-size="17" fill="#9A3412">A simple, friendly guide to your every-3-days blog engine</text>
+  <text x="500" y="130" text-anchor="middle" font-size="13" fill="#C2410C" font-style="italic">For LinkedIn growth · Shopify app installs · Founder authority</text>
+
+  <!-- THE BIG IDEA banner -->
+  <g filter="url(#soft)">
+    <rect x="80" y="160" width="840" height="90" rx="20" fill="#fff" stroke="#FB923C" stroke-width="2"/>
+    <text x="120" y="200" font-size="44">💡</text>
+    <text x="180" y="195" font-size="18" font-weight="700" fill="#7C2D12">The Big Idea</text>
+    <text x="180" y="220" font-size="14" fill="#1F2937">Publish 1 useful blog every 3 days. Each blog teaches first, sells last.</text>
+    <text x="180" y="240" font-size="14" fill="#1F2937">Then squeeze 3 LinkedIn posts out of it. Repeat for 90 days. Watch installs climb.</text>
+  </g>
+
+  <!-- STEP 1 -->
+  <g filter="url(#soft)">
+    <rect x="80" y="290" width="840" height="170" rx="20" fill="url(#card1)"/>
+    <circle cx="140" cy="350" r="40" fill="#fff"/>
+    <text x="140" y="365" text-anchor="middle" font-size="36">🔍</text>
+    <text x="210" y="335" font-size="22" font-weight="800" fill="#fff">Step 1 · Listen Before You Write</text>
+    <text x="210" y="365" font-size="14" fill="#FFEDD5">Once a month, peek at what's trending on Shopify (Sidekick, ChatGPT</text>
+    <text x="210" y="385" font-size="14" fill="#FFEDD5">checkout, BFCM…) and what your 20 competitors are blogging about.</text>
+    <text x="210" y="415" font-size="13" font-weight="700" fill="#fff">Tools you use:  Google Search Console · Ahrefs · Shopify Editions page</text>
+    <text x="210" y="438" font-size="12" fill="#FFEDD5" font-style="italic">⏱  About 2 hours, once a month</text>
+  </g>
+
+  <!-- arrow -->
+  <text x="500" y="485" text-anchor="middle" font-size="28" fill="#7C2D12">⬇</text>
+
+  <!-- STEP 2 -->
+  <g filter="url(#soft)">
+    <rect x="80" y="500" width="840" height="170" rx="20" fill="url(#card2)"/>
+    <circle cx="140" cy="560" r="40" fill="#fff"/>
+    <text x="140" y="575" text-anchor="middle" font-size="36">📅</text>
+    <text x="210" y="545" font-size="22" font-weight="800" fill="#fff">Step 2 · Plan 30 Blogs Up Front</text>
+    <text x="210" y="575" font-size="14" fill="#ECFDF5">Pre-decide the next 30 topics. Each one supports a Thalia app —</text>
+    <text x="210" y="595" font-size="14" fill="#ECFDF5">badges, bulk pricing, FBA, variant images, and so on.</text>
+    <text x="210" y="625" font-size="13" font-weight="700" fill="#fff">Why:  No more "what should I write today?" panic. Just open the calendar.</text>
+    <text x="210" y="648" font-size="12" fill="#ECFDF5" font-style="italic">📌  90 days of content already mapped in the workflow doc</text>
+  </g>
+
+  <text x="500" y="695" text-anchor="middle" font-size="28" fill="#7C2D12">⬇</text>
+
+  <!-- STEP 3 -->
+  <g filter="url(#soft)">
+    <rect x="80" y="710" width="840" height="170" rx="20" fill="url(#card3)"/>
+    <circle cx="140" cy="770" r="40" fill="#fff"/>
+    <text x="140" y="785" text-anchor="middle" font-size="36">✍</text>
+    <text x="210" y="755" font-size="22" font-weight="800" fill="#fff">Step 3 · Write Like a Helpful Friend</text>
+    <text x="210" y="785" font-size="14" fill="#DBEAFE">Open with a real problem a Shopify merchant feels. Teach them how to</text>
+    <text x="210" y="805" font-size="14" fill="#DBEAFE">fix it. THEN — only at the end — say "btw, our app does this for you."</text>
+    <text x="210" y="835" font-size="13" font-weight="700" fill="#fff">The mix:  70% teach · 30% sell  · 1,500–2,200 words · 5 nice images</text>
+    <text x="210" y="858" font-size="12" fill="#DBEAFE" font-style="italic">⏱  Takes ~4 hours over Day 1 and Day 2</text>
+  </g>
+
+  <text x="500" y="905" text-anchor="middle" font-size="28" fill="#7C2D12">⬇</text>
+
+  <!-- STEP 4 -->
+  <g filter="url(#soft)">
+    <rect x="80" y="920" width="840" height="170" rx="20" fill="url(#card4)"/>
+    <circle cx="140" cy="980" r="40" fill="#fff"/>
+    <text x="140" y="995" text-anchor="middle" font-size="36">🎯</text>
+    <text x="210" y="965" font-size="22" font-weight="800" fill="#fff">Step 4 · Make Google &amp; ChatGPT Love It</text>
+    <text x="210" y="995" font-size="14" fill="#EDE9FE">Add the keyword to your title, headings and intro. Drop a TL;DR box at</text>
+    <text x="210" y="1015" font-size="14" fill="#EDE9FE">the top and an FAQ at the bottom — that's what AI search loves to quote.</text>
+    <text x="210" y="1045" font-size="13" font-weight="700" fill="#fff">Don't forget:  Alt-text on every image · 2 internal links · 1 install link</text>
+    <text x="210" y="1068" font-size="12" fill="#EDE9FE" font-style="italic">🤖  Optimized for both Google &amp; AI Overviews (GEO-ready)</text>
+  </g>
+
+  <text x="500" y="1115" text-anchor="middle" font-size="28" fill="#7C2D12">⬇</text>
+
+  <!-- STEP 5 -->
+  <g filter="url(#soft)">
+    <rect x="80" y="1130" width="840" height="170" rx="20" fill="url(#card5)"/>
+    <circle cx="140" cy="1190" r="40" fill="#fff"/>
+    <text x="140" y="1205" text-anchor="middle" font-size="36">🚀</text>
+    <text x="210" y="1175" font-size="22" font-weight="800" fill="#fff">Step 5 · Hit Publish (Day 3, 9:30 AM)</text>
+    <text x="210" y="1205" font-size="14" fill="#FCE7F3">Quick founder check, then it goes live on thaliatechnologies.com.</text>
+    <text x="210" y="1225" font-size="14" fill="#FCE7F3">Same day, same hour — every single time. People notice consistency.</text>
+    <text x="210" y="1255" font-size="13" font-weight="700" fill="#fff">Bonus:  Auto-syndicate to Medium so a new audience finds you for free</text>
+    <text x="210" y="1278" font-size="12" fill="#FCE7F3" font-style="italic">📰  Like a newspaper — same time, same place, every 3rd day</text>
+  </g>
+
+  <text x="500" y="1325" text-anchor="middle" font-size="28" fill="#7C2D12">⬇</text>
+
+  <!-- STEP 6 - LinkedIn fan-out -->
+  <g filter="url(#soft)">
+    <rect x="80" y="1340" width="840" height="220" rx="20" fill="url(#card6)"/>
+    <circle cx="140" cy="1400" r="40" fill="#fff"/>
+    <text x="140" y="1415" text-anchor="middle" font-size="36">📣</text>
+    <text x="210" y="1385" font-size="22" font-weight="800" fill="#fff">Step 6 · Squeeze 3 LinkedIn Posts From It</text>
+    <text x="210" y="1415" font-size="14" fill="#FEF3C7">One blog isn't one post — it's three. Posted from the founder's</text>
+    <text x="210" y="1435" font-size="14" fill="#FEF3C7">profile (10× more reach than a company page).</text>
+
+    <rect x="115" y="1460" width="240" height="80" rx="10" fill="#fff" fill-opacity="0.25"/>
+    <text x="235" y="1485" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Day 3 · Hook Post</text>
+    <text x="235" y="1505" text-anchor="middle" font-size="11" fill="#FEF3C7">Short story + 3 takeaways</text>
+    <text x="235" y="1522" text-anchor="middle" font-size="11" fill="#FEF3C7">Link in 1st comment</text>
+
+    <rect x="380" y="1460" width="240" height="80" rx="10" fill="#fff" fill-opacity="0.25"/>
+    <text x="500" y="1485" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Day 5 · Carousel</text>
+    <text x="500" y="1505" text-anchor="middle" font-size="11" fill="#FEF3C7">8–10 slide PDF</text>
+    <text x="500" y="1522" text-anchor="middle" font-size="11" fill="#FEF3C7">3× more engagement</text>
+
+    <rect x="645" y="1460" width="240" height="80" rx="10" fill="#fff" fill-opacity="0.25"/>
+    <text x="765" y="1485" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Day 7 · Quote Card</text>
+    <text x="765" y="1505" text-anchor="middle" font-size="11" fill="#FEF3C7">One bold stat as a visual</text>
+    <text x="765" y="1522" text-anchor="middle" font-size="11" fill="#FEF3C7">Team re-shares it</text>
+  </g>
+
+  <text x="500" y="1585" text-anchor="middle" font-size="28" fill="#7C2D12">⬇</text>
+
+  <!-- STEP 7 -->
+  <g filter="url(#soft)">
+    <rect x="80" y="1600" width="840" height="135" rx="20" fill="url(#card7)"/>
+    <circle cx="140" cy="1665" r="40" fill="#fff"/>
+    <text x="140" y="1680" text-anchor="middle" font-size="36">📈</text>
+    <text x="210" y="1640" font-size="22" font-weight="800" fill="#fff">Step 7 · Watch, Learn, Refresh</text>
+    <text x="210" y="1670" font-size="14" fill="#CFFAFE">Every week peek at clicks &amp; installs. Every 90 days, polish your old</text>
+    <text x="210" y="1690" font-size="14" fill="#CFFAFE">posts — Google rewards fresh content with 10–30% more rankings.</text>
+    <text x="210" y="1718" font-size="12" fill="#CFFAFE" font-style="italic">🎁  Goal by Day 180:  25K visits/mo · 250 app installs/mo · 22 page-1 rankings</text>
+  </g>
+
+  <!-- footer -->
+  <text x="500" y="1770" text-anchor="middle" font-size="13" font-weight="700" fill="#7C2D12">Thalia Technologies · Listen → Plan → Write → Optimize → Publish → Amplify → Improve</text>
+  <text x="500" y="1790" text-anchor="middle" font-size="11" fill="#9A3412">Repeat every 3 days. That's it. That's the whole engine.</text>
+
+</svg>
